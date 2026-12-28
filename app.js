@@ -210,7 +210,7 @@ const TRACK_PROFILES = {
       label: 'Complete Profile',
       role: 'Behavior Therapist (RBT) • Healthcare & Patient Support • Customer Success',
       summary:
-        'Multidisciplinary specialist combining 3+ years of documented ABA behavioral therapy, audiology & speech-language pathology training, and high-touch client services. Brings HIPAA-compliant documentation, empathetic problem resolution, and native English & Arabic fluency alongside advanced ASL.',
+        'Multidisciplinary specialist combining 2+ years of documented ABA behavioral therapy, audiology & speech-language pathology training, and high-touch client services. Brings HIPAA-compliant documentation, empathetic problem resolution, and native English & Arabic fluency alongside advanced ASL.',
       cvButton: 'Download Healthcare & Support CV',
       skillsSubtitle: 'Full cross-functional skill set across clinical care, patient coordination, and remote client services.',
       skillsHeading: 'Clinical, Coordination & Client Services Skills',
@@ -219,7 +219,7 @@ const TRACK_PROFILES = {
       label: 'الملف الشامل',
       role: 'أخصائية علاج سلوكي (RBT) • دعم المرضى والرعاية الصحية • نجاح العملاء',
       summary:
-        'أخصائية متعددة التخصصات تجمع بين أكثر من 3 سنوات من الخبرة الموثقة في العلاج السلوكي التطبيقي (ABA)، والتدريب الإكلينيكي في السمعيات وأمراض النطق واللغة، وخدمة العملاء عالية الجودة. متقنة للتوثيق المتوافق مع HIPAA وحل المشكلات بتعاطف، مع إجادة العربية والإنجليزية كلغة أم ولغة الإشارة الأمريكية بمستوى متقدم.',
+        'أخصائية متعددة التخصصات تجمع بين أكثر من سنتين من الخبرة الموثقة في العلاج السلوكي التطبيقي (ABA)، والتدريب الإكلينيكي في السمعيات وأمراض النطق واللغة، وخدمة العملاء عالية الجودة. متقنة للتوثيق المتوافق مع HIPAA وحل المشكلات بتعاطف، مع إجادة العربية والإنجليزية كلغة أم ولغة الإشارة الأمريكية بمستوى متقدم.',
       cvButton: 'تحميل سيرة الرعاية الصحية والدعم',
       skillsSubtitle: 'مجموعة مهارات متكاملة تجمع بين الرعاية الإكلينيكية وتنسيق شؤون المرضى وخدمة العملاء عن بُعد.',
       skillsHeading: 'مهارات الرعاية الإكلينيكية والتنسيق وخدمة العملاء',
@@ -263,7 +263,7 @@ const TRACK_PROFILES = {
       label: 'Behavioral Therapy (ABA)',
       role: 'Behavior Therapist | Registered Behavior Technician (RBT)',
       summary:
-        'Registered Behavior Technician and Behavior Therapist with 3+ years of documented behavioral therapy experience supporting individuals with Autism Spectrum Disorder and developmental or behavioral needs through one-on-one ABA intervention, behavioral data collection, skill acquisition, and family collaboration.',
+        'Registered Behavior Technician and Behavior Therapist with 2+ years of documented behavioral therapy experience supporting individuals with Autism Spectrum Disorder and developmental or behavioral needs through one-on-one ABA intervention, behavioral data collection, skill acquisition, and family collaboration.',
       cvButton: 'Download ABA Therapy CV',
       skillsSubtitle: 'Focused on evidence-based ABA delivery, skill acquisition, behavior reduction, and ethical clinical documentation.',
       skillsHeading: 'Behavioral Therapy & ABA Competencies',
@@ -272,7 +272,7 @@ const TRACK_PROFILES = {
       label: 'العلاج السلوكي (ABA)',
       role: 'أخصائية علاج سلوكي | فنية سلوك معتمدة (RBT)',
       summary:
-        'فنية سلوك معتمدة (RBT) وأخصائية علاج سلوكي بخبرة موثقة تتجاوز 3 سنوات في دعم الأفراد ذوي اضطراب طيف التوحد والاحتياجات النمائية والسلوكية عبر جلسات ABA الفردية، وجمع البيانات السلوكية، واكتساب المهارات، وخفض السلوكيات التحدية، والتعاون الوثيق مع العائلات والفرق الإكلينيكية.',
+        'فنية سلوك معتمدة (RBT) وأخصائية علاج سلوكي بخبرة موثقة تتجاوز سنتين في دعم الأفراد ذوي اضطراب طيف التوحد والاحتياجات النمائية والسلوكية عبر جلسات ABA الفردية، وجمع البيانات السلوكية، واكتساب المهارات، وخفض السلوكيات التحدية، والتعاون الوثيق مع العائلات والفرق الإكلينيكية.',
       cvButton: 'تحميل سيرة العلاج السلوكي (ABA)',
       skillsSubtitle: 'تركيز على تطبيق تدخلات ABA المبنية على الأدلة، وتطوير المهارات، والتوثيق الإكلينيكي الأخلاقي.',
       skillsHeading: 'كفاءات العلاج السلوكي و ABA',
