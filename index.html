@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nancy Muqatash — Behavioral Therapy, Healthcare & Client Services Portfolio</title>
+  <meta
+    name="description"
+    content="Portfolio of Nancy Adel Muqatash — Registered Behavior Technician (RBT), Healthcare & Patient Support Specialist, and Customer Success Specialist. Native English & Arabic, Advanced ASL."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Epilogue:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="skipToContent">Skip to main content</a>
+
+  <!-- Subtle organic grain texture overlay -->
+  <div class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- Header & Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Nancy Muqatash Home">
+        <span class="brand-mark" aria-hidden="true">NM</span>
+        <span class="brand-name" data-i18n="brandName">Nancy Muqatash</span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Primary Navigation">
+        <a href="#about" class="nav-link" data-i18n="navAbout">About</a>
+        <a href="#experience" class="nav-link" data-i18n="navExperience">Experience</a>
+        <a href="#credentials" class="nav-link" data-i18n="navCredentials">Credentials</a>
+        <a href="#education" class="nav-link" data-i18n="navEducation">Education</a>
+        <a href="#resumes" class="nav-link" data-i18n="navResumes">Resumes</a>
+        <a href="#contact" class="nav-link" data-i18n="navContact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="lang-toggle"
+          id="lang-toggle"
+          aria-label="Switch language to Arabic"
+          title="Switch language"
+        >
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <circle cx="12" cy="12" r="9.5" />
+            <path d="M2.5 12h19M12 2.5a14.5 14.5 0 0 1 0 19M12 2.5a14.5 14.5 0 0 0 0 19" />
+          </svg>
+          <span id="lang-toggle-label">العربية</span>
+        </button>
+
+        <a href="#resumes" class="btn btn-primary btn-sm header-cta" data-i18n="navDownloadCv">Download CV</a>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Toggle navigation menu"
+        >
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <div class="container mobile-drawer-inner">
+        <a href="#about" class="mobile-nav-link" data-i18n="navAbout">About</a>
+        <a href="#experience" class="mobile-nav-link" data-i18n="navExperience">Experience</a>
+        <a href="#credentials" class="mobile-nav-link" data-i18n="navCredentials">Credentials</a>
+        <a href="#education" class="mobile-nav-link" data-i18n="navEducation">Education</a>
+        <a href="#resumes" class="mobile-nav-link" data-i18n="navResumes">Resumes</a>
+        <a href="#contact" class="mobile-nav-link" data-i18n="navContact">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span data-i18n="heroStatus">U.S. Citizen • Open to Remote, Hybrid &amp; International Roles</span>
+          </div>
+
+          <h1 class="hero-title" data-i18n="heroName">Nancy Adel Muqatash</h1>
+          <p class="hero-role" id="dynamic-role"></p>
+          <p class="hero-summary" id="dynamic-summary"></p>
+
+          <!-- Interactive Career Lens Switcher (Signature Differentiator) -->
+          <div class="lens-block" aria-labelledby="lens-heading">
+            <p class="lens-label" id="lens-heading" data-i18n="lensPrompt">Tailor this portfolio by role:</p>
+            <div class="lens-tabs" role="tablist" aria-label="Career track filter">
+              <button type="button" role="tab" class="lens-tab is-active" data-track="all" aria-selected="true" data-i18n="trackAll">
+                Complete Profile
+              </button>
+              <button type="button" role="tab" class="lens-tab" data-track="aba" aria-selected="false" data-i18n="trackAba">
+                Behavioral Therapy (ABA)
+              </button>
+              <button type="button" role="tab" class="lens-tab" data-track="healthcare" aria-selected="false" data-i18n="trackHealthcare">
+                Healthcare &amp; Patient Support
+              </button>
+              <button type="button" role="tab" class="lens-tab" data-track="customer-success" aria-selected="false" data-i18n="trackCs">
+                Customer Success
+              </button>
+            </div>
+          </div>
+
+          <div class="hero-actions">
+            <a
+              id="hero-cv-btn"
+              href="assets/Nancy_Muqatash_CV_Healthcare_Patient_Support_Remote.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary"
+            >
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M12 3v12m0 0l-4-4m4 4l4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              <span id="hero-cv-label">Download Healthcare CV</span>
+            </a>
+
+            <a href="mailto:muqatashnancy@gmail.com" class="btn btn-secondary">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <rect x="3" y="5" width="18" height="14" rx="2.5" />
+                <path d="M3.5 7l8.5 6 8.5-6" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+              <span data-i18n="ctaEmail">Email Nancy</span>
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/nancy-mukattash-0a7325209"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-ghost"
+            >
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z" />
+                <rect x="2" y="9" width="4" height="12" />
+                <circle cx="4" cy="4" r="2" />
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <div class="portrait-frame">
+            <img
+              src="assets/nancy-portrait.jpg"
+              alt="Portrait of Nancy Adel Muqatash"
+              class="portrait-img"
+              width="480"
+              height="620"
+            />
+          </div>
+          <div class="portrait-badge">
+            <div class="portrait-badge-title" data-i18n="badgeTitle">Certified &amp; Multilingual</div>
+            <div class="portrait-badge-sub" data-i18n="badgeSub">RBT • HIPAA • Red Cross CPR • EN / AR / ASL</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Verified Highlights Strip -->
+      <div class="container">
+        <div class="facts-strip">
+          <div class="fact-item">
+            <span class="fact-value">3+ <span data-i18n="factYearsUnit">Years</span></span>
+            <span class="fact-label" data-i18n="factYearsLabel">Documented Behavioral &amp; Clinical Care</span>
+          </div>
+          <div class="fact-item">
+            <span class="fact-value">3 <span data-i18n="factLangUnit">Languages</span></span>
+            <span class="fact-label" data-i18n="factLangLabel">Native English &amp; Arabic • Advanced ASL</span>
+          </div>
+          <div class="fact-item">
+            <span class="fact-value">UVA</span>
+            <span class="fact-label" data-i18n="factDegreeLabel">B.S. in Education, Speech-Language Pathology</span>
+          </div>
+          <div class="fact-item">
+            <span class="fact-value">20+ <span data-i18n="factHoursUnit">Hrs</span></span>
+            <span class="fact-label" data-i18n="factHoursLabel">Speech Clinical &amp; MCN Guided Observation</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About, Values & Clinical Readiness Section -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow" data-i18n="aboutEyebrow">Philosophy &amp; Values</p>
+          <h2 class="section-title" data-i18n="aboutTitle">Why Healthcare &amp; Client Care</h2>
+        </div>
+
+        <div class="about-grid">
+          <blockquote class="quote-card">
+            <svg class="quote-mark" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true">
+              <path d="M10 8C5.6 8 2 11.6 2 16v8h8v-8H6c0-2.2 1.8-4 4-4V8zm16 0c-4.4 0-8 3.6-8 8v8h8v-8h-4c0-2.2 1.8-4 4-4V8z" />
+            </svg>
+            <p class="quote-text" data-i18n="whyHealthcareQuote">
+              "I'm passionate about healthcare because it allows me to make a meaningful difference in people's lives while combining my interests in patient care, communication, and professional development. With my educational and clinical background, I see healthcare as a field where I can contribute, continue learning, and build a fulfilling long-term career."
+            </p>
+            <footer class="quote-attribution">
+              <span data-i18n="quoteAuthor">Nancy Adel Muqatash</span>
+              <span aria-hidden="true">•</span>
+              <span data-i18n="quoteLocation">Rancho Cucamonga, CA</span>
+            </footer>
+          </blockquote>
+
+          <div class="values-grid">
+            <article class="value-card">
+              <h3 class="value-title" data-i18n="val1Title">Adaptability</h3>
+              <p class="value-desc" data-i18n="val1Desc">
+                Able to adjust quickly to new environments, challenges, and responsibilities — stepping in proactively on high-volume clinical days.
+              </p>
+            </article>
+            <article class="value-card">
+              <h3 class="value-title" data-i18n="val2Title">Integrity</h3>
+              <p class="value-desc" data-i18n="val2Desc">
+                Committed to honesty, professionalism, HIPAA confidentiality, and maintaining lasting trust with patients, families, and teams.
+              </p>
+            </article>
+            <article class="value-card">
+              <h3 class="value-title" data-i18n="val3Title">Ambition</h3>
+              <p class="value-desc" data-i18n="val3Desc">
+                Motivated by continuous growth, learning, and solution-oriented communication that moves every challenge constructively forward.
+              </p>
+            </article>
+          </div>
+        </div>
+
+        <!-- Clinical Systems & Remote Work Readiness -->
+        <div class="readiness-strip">
+          <div class="readiness-item">
+            <div class="readiness-label" data-i18n="readyCaseloadLabel">ABA Caseload</div>
+            <div class="readiness-value" data-i18n="readyCaseloadValue">Up to 6 individual clients (1:1 sessions)</div>
+          </div>
+          <div class="readiness-item">
+            <div class="readiness-label" data-i18n="readySystemsLabel">Clinical Systems</div>
+            <div class="readiness-value" data-i18n="readySystemsValue">CarePOV • EMR &amp; Clinical Documentation</div>
+          </div>
+          <div class="readiness-item">
+            <div class="readiness-label" data-i18n="readyAvailLabel">Shift Flexibility</div>
+            <div class="readiness-value" data-i18n="readyAvailValue">Any shift, including weekends &amp; holidays</div>
+          </div>
+          <div class="readiness-item">
+            <div class="readiness-label" data-i18n="readyRemoteLabel">Remote Setup</div>
+            <div class="readiness-value" data-i18n="readyRemoteValue">Rancho Cucamonga, CA • 100/10 Mbps Internet</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Competencies & Languages Section -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow" data-i18n="skillsEyebrow">Capabilities &amp; Communication</p>
+          <h2 class="section-title" data-i18n="skillsTitle">Core Competencies</h2>
+          <p class="section-subtitle" id="skills-subtitle"></p>
+        </div>
+
+        <div class="skills-layout">
+          <div class="skills-card">
+            <h3 class="card-heading" id="skills-group-heading"></h3>
+            <ul class="skills-chips" id="skills-list" aria-live="polite"></ul>
+          </div>
+
+          <div class="languages-card">
+            <h3 class="card-heading" data-i18n="languagesHeading">Inclusive &amp; Multilingual Communication</h3>
+            <p class="languages-intro" data-i18n="languagesIntro">
+              Communicating with empathy and clarity across spoken and signed languages for diverse patients, families, and global teams.
+            </p>
+            <div class="language-bars">
+              <div class="lang-row">
+                <div class="lang-row-top">
+                  <span class="lang-name" data-i18n="langEnglish">English</span>
+                  <span class="lang-level" data-i18n="levelNative">Native</span>
+                </div>
+                <div class="lang-meter" aria-hidden="true"><span style="width: 100%"></span></div>
+              </div>
+              <div class="lang-row">
+                <div class="lang-row-top">
+                  <span class="lang-name" data-i18n="langArabic">Arabic</span>
+                  <span class="lang-level" data-i18n="levelNative">Native</span>
+                </div>
+                <div class="lang-meter" aria-hidden="true"><span style="width: 100%"></span></div>
+              </div>
+              <div class="lang-row">
+                <div class="lang-row-top">
+                  <span class="lang-name" data-i18n="langAsl">American Sign Language (ASL)</span>
+                  <span class="lang-level" data-i18n="levelAdvanced">Advanced</span>
+                </div>
+                <div class="lang-meter" aria-hidden="true"><span style="width: 88%"></span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Professional Experience Section -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header section-header-row">
+          <div>
+            <p class="section-eyebrow" data-i18n="expEyebrow">Career Timeline</p>
+            <h2 class="section-title" data-i18n="expTitle">Professional Experience</h2>
+          </div>
+          <p class="filter-indicator" id="exp-filter-indicator" aria-live="polite"></p>
+        </div>
+
+        <div class="timeline" id="experience-list"></div>
+      </div>
+    </section>
+
+    <!-- Verified Credentials & Certificates Section -->
+    <section class="section section-alt" id="credentials">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow" data-i18n="credEyebrow">Official Documentation</p>
+          <h2 class="section-title" data-i18n="credTitle">Verified Credentials &amp; Certificates</h2>
+          <p class="section-subtitle" data-i18n="credSubtitle">
+            Original electronic credentials and clinical observation records with official third-party verification codes.
+          </p>
+        </div>
+
+        <div class="credentials-grid" id="credentials-grid"></div>
+
+        <!-- Additional Certifications Bar -->
+        <div class="cert-badges-bar">
+          <div class="cert-pill">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M9 12l2 2 4-4m6 2a9 9 0 1 1-18 0 9 9 0 0 1 18 0z" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <div>
+              <strong data-i18n="certRbtTitle">Registered Behavior Technician (RBT)</strong>
+              <span data-i18n="certRbtOrg">Autism Partnership Foundation</span>
+            </div>
+          </div>
+          <div class="cert-pill">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M12 3l7 4v5c0 4.5-3 8.2-7 9-4-.8-7-4.5-7-9V7l7-4z" stroke-linecap="round" stroke-linejoin="round" />
+              <path d="M9.5 12l1.8 1.8 3.7-3.8" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <div>
+              <strong data-i18n="certHipaaTitle">HIPAA Certified</strong>
+              <span data-i18n="certHipaaOrg">Patient Privacy &amp; Clinical Confidentiality</span>
+            </div>
+          </div>
+          <div class="cert-pill">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+              <path d="M12 21s-7-4.5-9-9.5A5.4 5.4 0 0 1 12 6.8a5.4 5.4 0 0 1 9 4.7c-2 5-9 9.5-9 9.5z" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+            <div>
+              <strong data-i18n="certCprTitle">Adult &amp; Pediatric CPR</strong>
+              <span data-i18n="certCprOrg">American Red Cross • Valid through Apr 2027</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Achievements Section -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow" data-i18n="eduEyebrow">Academic Foundation</p>
+          <h2 class="section-title" data-i18n="eduTitle">Education &amp; Honors</h2>
+        </div>
+
+        <div class="edu-honors-grid">
+          <div class="edu-column" id="education-list"></div>
+
+          <div class="honors-card">
+            <h3 class="card-heading" data-i18n="honorsHeading">Selected Achievements &amp; Research</h3>
+            <ul class="honors-list" id="honors-list"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tailored CV Downloads Section -->
+    <section class="section section-alt" id="resumes">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow" data-i18n="resumesEyebrow">Role-Specific Resumes</p>
+          <h2 class="section-title" data-i18n="resumesTitle">Download Tailored CVs</h2>
+          <p class="section-subtitle" data-i18n="resumesSubtitle">
+            Choose the version aligned with your team's hiring needs. All PDFs are formatted for quick review and ATS compatibility.
+          </p>
+        </div>
+
+        <div class="resumes-grid" id="resumes-grid"></div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-panel">
+          <div class="contact-copy">
+            <p class="section-eyebrow contact-eyebrow" data-i18n="contactEyebrow">Get in Touch</p>
+            <h2 class="contact-title" data-i18n="contactTitle">Let's work together to support your clients and patients.</h2>
+            <p class="contact-text" data-i18n="contactText">
+              Available for remote, hybrid, or on-site roles in behavioral therapy, healthcare patient support, care coordination, and customer success. Email is preferred for initial inquiries.
+            </p>
+          </div>
+
+          <div class="contact-methods">
+            <div class="contact-card">
+              <div class="contact-card-label" data-i18n="contactEmailLabel">Email (Preferred)</div>
+              <a href="mailto:muqatashnancy@gmail.com" class="contact-card-value">muqatashnancy@gmail.com</a>
+              <button type="button" class="copy-btn" id="copy-email-btn" data-email="muqatashnancy@gmail.com">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <rect x="9" y="9" width="11" height="11" rx="2" />
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+                </svg>
+                <span id="copy-email-label" data-i18n="copyEmail">Copy email</span>
+              </button>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-card-label" data-i18n="contactPhoneLabel">Phone</div>
+              <a href="tel:+19099681611" class="contact-card-value" dir="ltr">+1 (909) 968-1611</a>
+              <span class="contact-card-note" data-i18n="contactCitizenNote">U.S. Citizen • Remote / International</span>
+            </div>
+
+            <div class="contact-card">
+              <div class="contact-card-label">LinkedIn</div>
+              <a
+                href="https://www.linkedin.com/in/nancy-mukattash-0a7325209"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="contact-card-value"
+              >
+                <span data-i18n="contactLinkedinCta">View LinkedIn Profile</span>
+                <svg class="icon icon-inline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path d="M7 17L17 7M9 7h8v8" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </a>
+              <span class="contact-card-note" data-i18n="contactLinkedinNote">Professional network &amp; background</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">
+        <span data-i18n="footerName">Nancy Adel Muqatash</span>
+        <span aria-hidden="true">•</span>
+        <span data-i18n="footerLocation">Remote &amp; International</span>
+      </p>
+      <a href="#top" class="back-to-top" data-i18n="backToTop">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
